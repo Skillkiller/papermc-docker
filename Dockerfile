@@ -1,8 +1,9 @@
+ARG MINEBASE_BASE_IMAGE="ghcr.io/zekrotja/minebase"
 ARG MINEBASE_IMAGE="jdk-21"
 
 # ---------------------------------------------------
 
-FROM ghcr.io/zekrotja/minebase:$MINEBASE_IMAGE
+FROM ${MINEBASE_BASE_IMAGE}:${MINEBASE_IMAGE}
 
 RUN apt-get update -y &&\
     apt-get install -y coreutils
